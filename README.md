@@ -1,0 +1,1 @@
+# partnerguard-config
